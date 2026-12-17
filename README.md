@@ -6,7 +6,7 @@
 [@fujitalon](https://twitter.com/fujitalon)さんが開発・運用していたのだが、  
 音信不通より事実上の運用終了状態。  
 
-* [ドラココなう！](http://ch.nicovideo.jp/Wangdora/blomaga/ar893567)  
+* [ドラココなう！](https://dorakoko.com/)  
 [@Wangdora](https://twitter.com/wangdora)さんが開発・運用している事実上の後継サービス。  
 
 * [ココイコなう！(α)](http://www.hirakky.jp/kokoiko/)  
@@ -25,7 +25,7 @@
 |[今ココなう！(β)](http://imakoko-gps.appspot.com/)  |PaaS|×|〇||〇|〇|〇|
 |[ドラココなう！](http://ch.nicovideo.jp/Wangdora/blomaga/ar893567)  |PaaS|〇|||[〇](http://ch.nicovideo.jp/Wangdora/blomaga/ar792238)|[〇](http://park5.wakwak.com/~mai/reg.html)|[〇](http://ch.nicovideo.jp/Wangdora/blomaga/ar1088770)|
 |[ココイコなう！(α)](http://www.hirakky.jp/kokoiko/)  |PaaS|△|||[〇](http://www.hirakky.jp/kokoiko/apk/app_kokoiko_Version1.4.0.apk)|||
-|[仮ココなう](https://github.com/hamache9821/ImacocoServer)  |SaaS|△|||△|△|〇|
+|[仮ココなう](https://github.com/hamache9821/ImacocoServer)  |SaaS|×|||×|×|〇|
 |[ろけぽす](https://locapos.com/)  |SaaS|〇|[〇](http://soft.udonge.net/mikaboshi/)|[〇](http://soft.udonge.net/mikaboshi/)||||
   
 〇：あり　△：開発中  ×：停止
